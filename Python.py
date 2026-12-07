@@ -1,3 +1,4 @@
+print("DATA TYPES")
 price = 249
 qty = 3
 name = "Basmati Rice"
@@ -23,6 +24,8 @@ print(0.1+0.4 == 0.5)
 
 print('*********************************************')
 
+print("DICTIONARY")
+
 user = {
     "name": 'Ali khan',
     "location": 'Islamabad',
@@ -33,10 +36,14 @@ user = {
 print(user)
 
 
+print("LIST")
+
 sales = [120, 450, 80, 990, 300]
 stores = ["F-6", "G-9", "I-8", "Blue Area", "DHA"]
 
 print('*********************************************')
+
+print('IF ELSE')
 
 score = 82
 
@@ -57,7 +64,7 @@ for num in range(20):
     if num % 2 == 0:
         Total += num ** 2
 
-
+print("FUNCTION")
 
 def farrukh(text):
     return text
@@ -70,6 +77,7 @@ def Function(NUM):
 
 print(Function(3))
 
+print("LIST")
 
 Nums = [1, 2, 3, 4, 5]
 
@@ -107,15 +115,30 @@ ListNum1 = [2, 4, 6, 8, 10, 12]
 for num in ListNum1:
     print(num * 2)
 
+print("TUPLE")
+
 Tup = (1, 2, 3, 4, 5)
 
 print(Tup)
 
+print("*********************************************************")
+
+print("ERROR HANDLING")
+
+# try:
+#     num = int(input("Enter a name..."))
+#     result = 100 / num
+
+# except ValueError:
+#     print("Invalid input, please enter digits only...")
+
+# except ZeroDivisionError:
+#     print("Cannot divide by zero...")
 
 
-
-
-
+with open("File.txt.txt", "r", encoding="utf-8") as file:
+    content = file.read()
+    print(content)
 
 
 
