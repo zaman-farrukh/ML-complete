@@ -140,11 +140,15 @@ with open("File.txt.txt", "r", encoding="utf-8") as file:
     content = file.read()
     print(content)
 
+print("ITERATORS")
 
+nums = [10, 20, 30]
 
+it = iter(nums)
 
-
-
+print(next(it))
+print(next(it))
+print(next(it))
 
 
 
