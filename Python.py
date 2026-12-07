@@ -21,3 +21,115 @@ print(name[0:1])
 print("rice" in name.lower())
 print(0.1+0.4 == 0.5)
 
+print('*********************************************')
+
+user = {
+    "name": 'Ali khan',
+    "location": 'Islamabad',
+    "date": '2024/05/09',
+    "skills": ['Python', 'Pandas']
+}
+
+print(user)
+
+
+sales = [120, 450, 80, 990, 300]
+stores = ["F-6", "G-9", "I-8", "Blue Area", "DHA"]
+
+print('*********************************************')
+
+score = 82
+
+if score >= 90:
+    grade = "A"
+elif score >= 80:
+    grade = "B"
+elif score >= 70:
+    grade = "C"
+else:
+    grade = "F"
+
+# print(grade)
+
+Total = 0
+
+for num in range(20):
+    if num % 2 == 0:
+        Total += num ** 2
+
+
+
+def farrukh(text):
+    return text
+
+# print(farrukh("farrukh"))
+
+
+def Function(NUM):
+    return NUM * 2
+
+print(Function(3))
+
+
+Nums = [1, 2, 3, 4, 5]
+
+Nums.append(0)
+Nums.extend([23, 43])
+Nums.remove(1)
+print(Nums)
+
+Nums1 = {1, 2, 3, 4, 5}
+
+print(Nums1)
+
+
+tax = 0.05
+
+
+def calculate_total(price):
+    discount = 10
+    return (price - discount) * (1 + tax)
+
+print(calculate_total(100))
+
+skills = ['Python', 'SQL', 'Pandas', 'Git']
+
+skills.sort(reverse=True)
+
+print(skills)
+
+for i in skills:
+    print(i)
+
+
+ListNum1 = [2, 4, 6, 8, 10, 12]
+
+for num in ListNum1:
+    print(num * 2)
+
+Tup = (1, 2, 3, 4, 5)
+
+print(Tup)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
