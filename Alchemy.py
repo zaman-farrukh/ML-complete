@@ -48,10 +48,10 @@ metadata.create_all(engine)
 
 # 3. INSERT IMAGINARY DATA
 sample_data = [
-    {"sale_id": 1, "Item": "Laptop", "Qty": 3, "Price": 1000.0},
-    {"sale_id": 2, "Item": "Mouse", "Qty": 15, "Price": 25.0},
-    {"sale_id": 3, "Item": "Keyboard", "Qty": 8, "Price": 75.0},
-    {"sale_id": 4, "Item": "Monitor", "Qty": 6, "Price": 300.0},
+    {"sale_id": 1, "Item": "Laptop", "Qty": 3,    "Price": 1000.0},
+    {"sale_id": 2, "Item": "Mouse", "Qty": 15,    "Price": 25.0},
+    {"sale_id": 3, "Item": "Keyboard", "Qty": 8,  "Price": 75.0},
+    {"sale_id": 4, "Item": "Monitor", "Qty": 6,   "Price": 300.0},
     {"sale_id": 5, "Item": "USB Cable", "Qty": 2, "Price": 10.0},
 ]
 
