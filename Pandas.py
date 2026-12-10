@@ -46,7 +46,7 @@ df = pd.DataFrame(data, index=['emp1', 'emp2', 'emp3', 'emp4'])
 # Selecting a Column
 # print(df['Name'])
 # print(df[['Name', 'Age']])
-print(df.head())
+# print(df.head())
 print("*****************")
 
 
@@ -55,8 +55,50 @@ print("*****************")
 
 # LABEL BASED INDEXING
 # .loc selects data strictly by index names and column names. Its syntax is always df.loc[row_selection, column_selection].
-print(f"{df.head()} \n")
-print(df.loc['emp3', 'Salary'])
+# print(f"{df.head()} \n")
+# print(df.loc['emp3', 'Salary'])
+
+
+# print(df.loc['emp2', 'Name'])
+# print(df.loc['emp1': 'emp2', 'Name': 'Salary'])
+
+
+# print(df.iloc[0:3])
+# print(df.iloc[1:3])
+
+# print(df.head())
+# print(df.loc['emp1', 'City'])
+
+# print(df.loc[['emp1', 'emp2'], ['Name', 'Age']])
+
+# MINI PANDAS PROJECT
+
+df = pd.read_csv('practice_customer_data.csv')
+
+# Finding Duplicates
+duplicates = df.duplicated().sum()
+print(f"Number of duplicates: {duplicates}")
+
+# Removing Duplicates
+df = df.drop_duplicates()
+
+# Checking duplicates after droping all
+print(f"After dropping duplicates: {df.duplicated().sum()}")
+
+# Handle missing values
+print(df.isnull().sum())
+df['age'] = df['age'].fillna(df['age'].median())
+df['category'] = df['category'].fillna('unknown')
+print(df.isnull().sum())
+
+
+
+
+
+
+
+
+
 
 
 
